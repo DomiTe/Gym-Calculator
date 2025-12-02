@@ -1,0 +1,14 @@
+/home/dominic/Dokumente/code/bin/Debug/net9.0/code
+/home/dominic/Dokumente/code/bin/Debug/net9.0/code.deps.json
+/home/dominic/Dokumente/code/bin/Debug/net9.0/code.runtimeconfig.json
+/home/dominic/Dokumente/code/bin/Debug/net9.0/code.dll
+/home/dominic/Dokumente/code/bin/Debug/net9.0/code.pdb
+/home/dominic/Dokumente/code/obj/Debug/net9.0/code.GeneratedMSBuildEditorConfig.editorconfig
+/home/dominic/Dokumente/code/obj/Debug/net9.0/code.AssemblyInfoInputs.cache
+/home/dominic/Dokumente/code/obj/Debug/net9.0/code.AssemblyInfo.cs
+/home/dominic/Dokumente/code/obj/Debug/net9.0/code.csproj.CoreCompileInputs.cache
+/home/dominic/Dokumente/code/obj/Debug/net9.0/code.dll
+/home/dominic/Dokumente/code/obj/Debug/net9.0/refint/code.dll
+/home/dominic/Dokumente/code/obj/Debug/net9.0/code.pdb
+/home/dominic/Dokumente/code/obj/Debug/net9.0/code.genruntimeconfig.cache
+/home/dominic/Dokumente/code/obj/Debug/net9.0/ref/code.dll
