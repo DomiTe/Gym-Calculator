@@ -1,0 +1,6 @@
+@FitApp.API_HostAddress = http://localhost:5201
+
+GET {{FitApp.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
