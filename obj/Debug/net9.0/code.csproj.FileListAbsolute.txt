@@ -12,3 +12,4 @@
 /home/dominic/Dokumente/code/obj/Debug/net9.0/code.pdb
 /home/dominic/Dokumente/code/obj/Debug/net9.0/code.genruntimeconfig.cache
 /home/dominic/Dokumente/code/obj/Debug/net9.0/ref/code.dll
+/home/dominic/Dokumente/code/obj/Debug/net9.0/code.sourcelink.json

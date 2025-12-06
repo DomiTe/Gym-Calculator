@@ -1,0 +1,251 @@
+[
+  {
+    "WeekNumber": 1,
+    "BenchSets": [
+      {
+        "Weight": 52.5,
+        "Reps": 5,
+        "Percentage": 0.65,
+        "IsAmrap": false
+      },
+      {
+        "Weight": 60,
+        "Reps": 5,
+        "Percentage": 0.75,
+        "IsAmrap": false
+      },
+      {
+        "Weight": 70,
+        "Reps": 5,
+        "Percentage": 0.85,
+        "IsAmrap": true
+      }
+    ],
+    "OverheadSets": [
+      {
+        "Weight": 35,
+        "Reps": 5,
+        "Percentage": 0.65,
+        "IsAmrap": false
+      },
+      {
+        "Weight": 40,
+        "Reps": 5,
+        "Percentage": 0.75,
+        "IsAmrap": false
+      },
+      {
+        "Weight": 45,
+        "Reps": 5,
+        "Percentage": 0.85,
+        "IsAmrap": true
+      }
+    ],
+    "DeadliftSets": [
+      {
+        "Weight": 110,
+        "Reps": 5,
+        "Percentage": 0.65,
+        "IsAmrap": false
+      },
+      {
+        "Weight": 127.5,
+        "Reps": 5,
+        "Percentage": 0.75,
+        "IsAmrap": false
+      },
+      {
+        "Weight": 145,
+        "Reps": 5,
+        "Percentage": 0.85,
+        "IsAmrap": true
+      }
+    ],
+    "SquatSets": [
+      {
+        "Weight": 70,
+        "Reps": 5,
+        "Percentage": 0.65,
+        "IsAmrap": false
+      },
+      {
+        "Weight": 80,
+        "Reps": 5,
+        "Percentage": 0.75,
+        "IsAmrap": false
+      },
+      {
+        "Weight": 92.5,
+        "Reps": 5,
+        "Percentage": 0.85,
+        "IsAmrap": true
+      }
+    ]
+  },
+  {
+    "WeekNumber": 2,
+    "BenchSets": [
+      {
+        "Weight": 57.5,
+        "Reps": 3,
+        "Percentage": 0.7,
+        "IsAmrap": false
+      },
+      {
+        "Weight": 65,
+        "Reps": 3,
+        "Percentage": 0.8,
+        "IsAmrap": false
+      },
+      {
+        "Weight": 72.5,
+        "Reps": 3,
+        "Percentage": 0.9,
+        "IsAmrap": true
+      }
+    ],
+    "OverheadSets": [
+      {
+        "Weight": 37.5,
+        "Reps": 3,
+        "Percentage": 0.7,
+        "IsAmrap": false
+      },
+      {
+        "Weight": 42.5,
+        "Reps": 3,
+        "Percentage": 0.8,
+        "IsAmrap": false
+      },
+      {
+        "Weight": 47.5,
+        "Reps": 3,
+        "Percentage": 0.9,
+        "IsAmrap": true
+      }
+    ],
+    "DeadliftSets": [
+      {
+        "Weight": 120,
+        "Reps": 3,
+        "Percentage": 0.7,
+        "IsAmrap": false
+      },
+      {
+        "Weight": 137.5,
+        "Reps": 3,
+        "Percentage": 0.8,
+        "IsAmrap": false
+      },
+      {
+        "Weight": 155,
+        "Reps": 3,
+        "Percentage": 0.9,
+        "IsAmrap": true
+      }
+    ],
+    "SquatSets": [
+      {
+        "Weight": 75,
+        "Reps": 3,
+        "Percentage": 0.7,
+        "IsAmrap": false
+      },
+      {
+        "Weight": 87.5,
+        "Reps": 3,
+        "Percentage": 0.8,
+        "IsAmrap": false
+      },
+      {
+        "Weight": 97.5,
+        "Reps": 3,
+        "Percentage": 0.9,
+        "IsAmrap": true
+      }
+    ]
+  },
+  {
+    "WeekNumber": 3,
+    "BenchSets": [
+      {
+        "Weight": 60,
+        "Reps": 5,
+        "Percentage": 0.75,
+        "IsAmrap": false
+      },
+      {
+        "Weight": 70,
+        "Reps": 3,
+        "Percentage": 0.85,
+        "IsAmrap": false
+      },
+      {
+        "Weight": 77.5,
+        "Reps": 1,
+        "Percentage": 0.95,
+        "IsAmrap": true
+      }
+    ],
+    "OverheadSets": [
+      {
+        "Weight": 40,
+        "Reps": 5,
+        "Percentage": 0.75,
+        "IsAmrap": false
+      },
+      {
+        "Weight": 45,
+        "Reps": 3,
+        "Percentage": 0.85,
+        "IsAmrap": false
+      },
+      {
+        "Weight": 52.5,
+        "Reps": 1,
+        "Percentage": 0.95,
+        "IsAmrap": true
+      }
+    ],
+    "DeadliftSets": [
+      {
+        "Weight": 127.5,
+        "Reps": 5,
+        "Percentage": 0.75,
+        "IsAmrap": false
+      },
+      {
+        "Weight": 145,
+        "Reps": 3,
+        "Percentage": 0.85,
+        "IsAmrap": false
+      },
+      {
+        "Weight": 162.5,
+        "Reps": 1,
+        "Percentage": 0.95,
+        "IsAmrap": true
+      }
+    ],
+    "SquatSets": [
+      {
+        "Weight": 80,
+        "Reps": 5,
+        "Percentage": 0.75,
+        "IsAmrap": false
+      },
+      {
+        "Weight": 92.5,
+        "Reps": 3,
+        "Percentage": 0.85,
+        "IsAmrap": false
+      },
+      {
+        "Weight": 102.5,
+        "Reps": 1,
+        "Percentage": 0.95,
+        "IsAmrap": true
+      }
+    ]
+  }
+]

@@ -24,9 +24,9 @@ class Program
         {
             WendlerCalculator calculator = new WendlerCalculator();
             Console.WriteLine($"\nYour Bench Max is: {maxBench * 0.9} kg\n");
-            Console.WriteLine($"Your Bench Max is: {maxOverhead * 0.9} kg\n");
-            Console.WriteLine($"Your Bench Max is: {maxDeadlift * 0.9} kg\n");
-            Console.WriteLine($"Your Bench Max is: {maxSquat * 0.9} kg\n");
+            Console.WriteLine($"Your Overhead Press Max is: {maxOverhead * 0.9} kg\n");
+            Console.WriteLine($"Your Deadlift Max is: {maxDeadlift * 0.9} kg\n");
+            Console.WriteLine($"Your Squat Max is: {maxSquat * 0.9} kg\n");
 
             for(int week = 1; week < 4; week++)
             {
